@@ -23,7 +23,9 @@ public class Simulation {
 		try {
 			Simulation sim = new Simulation(args[0]);
 			sim.start();
+			
 		} catch (FileNotFoundException e) {
+			
 			System.out.println("File not found.");
 		}
 	}

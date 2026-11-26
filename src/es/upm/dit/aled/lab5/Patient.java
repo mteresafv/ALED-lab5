@@ -164,6 +164,7 @@ public class Patient extends Thread {
 	 */
 	@Override
 	public void run() {
+		
 		// TODO
 	}
 
