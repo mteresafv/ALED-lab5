@@ -44,6 +44,7 @@ public class Patient extends Thread {
 		this.color = Color.GRAY; // Default color
 	}
 
+	
 	/**
 	 * Returns the number of the Patient.
 	 * 
@@ -129,6 +130,7 @@ public class Patient extends Thread {
 	 * Advances the Patient's protocol. The Patient is moved to the new Area, the
 	 * movement is animated by the GUI and the index is increased by one.
 	 */
+	
 	private void advanceProtocol() {
 		Transfer transfer = protocol.get(indexProtocol);
 		indexProtocol++;

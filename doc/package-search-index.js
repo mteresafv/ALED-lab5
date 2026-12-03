@@ -1,1 +1,1 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"es.upm.dit.aled.lab5"}];updateSearchResults();
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"es.upm.dit.aled.lab5"},{"l":"es.upm.dit.aled.lab5.gui"}];updateSearchResults();
