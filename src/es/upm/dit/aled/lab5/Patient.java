@@ -59,15 +59,18 @@ public class Patient extends Thread {
 	 * 
 	 * @return The protocol.
 	 */
+	
 	public List<Transfer> getProtocol() {
 		return protocol;
 	}
+
 
 	/**
 	 * Returns the current location of the Patient.
 	 * 
 	 * @return The current location.
 	 */
+	
 	public Area getLocation() {
 		return location;
 	}
@@ -77,6 +80,7 @@ public class Patient extends Thread {
 	 * 
 	 * @param location The new location.
 	 */
+	
 	public void setLocation(Area location) {
 		this.location = location;
 	}
@@ -86,6 +90,7 @@ public class Patient extends Thread {
 	 * 
 	 * @return The position.
 	 */
+	
 	public Position2D getPosition() {
 		return position;
 	}
