@@ -42,6 +42,7 @@ public class Patient extends Thread {
 		this.location = initialLocation;
 		this.position = initialLocation.getPosition();
 		this.color = Color.GRAY; // Default color
+		
 	}
 
 	
